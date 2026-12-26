@@ -104,8 +104,8 @@ android {
         minSdk = 27
         targetSdk = 36
         applicationId = "dev.tohshell.launcher"
-        versionCode = 6
-        versionName = "0.2.4"
+        versionCode = 7
+        versionName = "0.2.5"
         ndk {
             abiFilters.add("arm64-v8a")
             // abiFilters.add("armeabi-v7a")
